@@ -12,3 +12,12 @@ class T(unittest.TestCase):
         p=[{"name":"<x>","url":"https://e.com","desc":"<script>","stars":1,"lang":"Go","topic":"llm","pushed":""}]
         h=g.render(p,"t","s"); self.assertIn("&lt;script&gt;",h); self.assertIn("今日精选",h)
 if __name__=="__main__": unittest.main()
+class T2(unittest.TestCase):
+    def test_recent_sorted(self):
+        ps=[{"name":"a","pushed":"2026-01-01"},{"name":"b","pushed":"2026-12-01"},{"name":"c","pushed":""}]
+        self.assertEqual([p["name"] for p in g.recent_updates(ps)],["b","a"])
+    def test_render_v2(self):
+        p=[{"name":"x/y","url":"https://e.com","desc":"d","stars":1,"lang":"Go","topic":"llm","pushed":"2026-12-27"}]
+        h=g.render(p,"t","s")
+        for s in ["更新看板","学习路线清单","localStorage","gh-roadmap-v2","2026-12-27"]:
+            self.assertIn(s,h)

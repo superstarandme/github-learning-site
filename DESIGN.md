@@ -38,3 +38,4 @@
 
 ## 发布记录
 - 2026-12-27 用户批准发布。Muse 经 GitHub connector 建仓被拒（403 Resource not accessible by integration）：App 无建仓权限/新仓未勾选。待用户建公开仓 github-learning-site 并在 GitHub App 勾选后，Muse 推文件、启用 Pages、回读验证。迭代路线见上，发布后持续执行。
+- 2026-12-27 主体已推 main（ae3e821）；workflow 因 GitHub App 无 workflows 权限被拒，改走替代上线：`docs/index.html`（site/index.html 副本）推仓，Pages 从 main /docs 部署。每日自动更新改由 Muse 定时任务抓取生成后推送 docs/index.html 实现，不依赖 Actions。

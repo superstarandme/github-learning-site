@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-27 07:25 UTC",
+ "generated_at": "2026-12-28 01:22 UTC",
  "source": "GitHub API",
  "projects": [
   {
    "name": "makerspet/oomwoo",
    "url": "https://github.com/makerspet/oomwoo",
    "desc": "Open-source vacuum robot cleaner",
-   "stars": 13485,
+   "stars": 13486,
    "lang": "Python",
    "topic": "ros2",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-27"
   },
   {
    "name": "PX4/PX4-Autopilot",
    "url": "https://github.com/PX4/PX4-Autopilot",
    "desc": "PX4 Autopilot Software",
-   "stars": 13345,
+   "stars": 13349,
    "lang": "C++",
    "topic": "ros2",
    "pushed": "2026-12-27"
@@ -33,7 +33,7 @@
    "name": "ros-navigation/navigation2",
    "url": "https://github.com/ros-navigation/navigation2",
    "desc": "ROS 2 Navigation Framework and System",
-   "stars": 5266,
+   "stars": 5268,
    "lang": "C++",
    "topic": "ros2",
    "pushed": "2026-12-23"
@@ -42,16 +42,16 @@
    "name": "dimensionalOS/dimos",
    "url": "https://github.com/dimensionalOS/dimos",
    "desc": "Dimensional is the agentic operating system for physical space. Command humanoids, quadrupeds, drones, and other hardware platforms in natural language and buil",
-   "stars": 4898,
+   "stars": 4900,
    "lang": "Python",
    "topic": "ros2",
-   "pushed": "2026-12-27"
+   "pushed": "2026-12-28"
   },
   {
    "name": "cyberbotics/webots",
    "url": "https://github.com/cyberbotics/webots",
    "desc": "Webots Robot Simulator",
-   "stars": 4847,
+   "stars": 4849,
    "lang": "C++",
    "topic": "ros2",
    "pushed": "2026-12-25"
@@ -60,7 +60,7 @@
    "name": "Developer-Y/cs-video-courses",
    "url": "https://github.com/Developer-Y/cs-video-courses",
    "desc": "List of Computer Science courses with video lectures.",
-   "stars": 85264,
+   "stars": 85272,
    "lang": "-",
    "topic": "robotics",
    "pushed": "2026-12-25"
@@ -69,16 +69,16 @@
    "name": "commaai/openpilot",
    "url": "https://github.com/commaai/openpilot",
    "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-   "stars": 66844,
+   "stars": 66875,
    "lang": "Python",
    "topic": "robotics",
-   "pushed": "2026-12-27"
+   "pushed": "2026-12-28"
   },
   {
    "name": "NaiboWang/EasySpider",
    "url": "https://github.com/NaiboWang/EasySpider",
    "desc": "A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/网页爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智能化服务封装系统。",
-   "stars": 44873,
+   "stars": 44875,
    "lang": "JavaScript",
    "topic": "robotics",
    "pushed": "2026-12-21"
@@ -87,7 +87,7 @@
    "name": "AtsushiSakai/PythonRobotics",
    "url": "https://github.com/AtsushiSakai/PythonRobotics",
    "desc": "Python sample codes and textbook for robotics algorithms.",
-   "stars": 31196,
+   "stars": 31201,
    "lang": "Python",
    "topic": "robotics",
    "pushed": "2026-12-21"
@@ -96,7 +96,7 @@
    "name": "harvard-edge/cs249r_book",
    "url": "https://github.com/harvard-edge/cs249r_book",
    "desc": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
-   "stars": 30633,
+   "stars": 30666,
    "lang": "Python",
    "topic": "robotics",
    "pushed": "2026-12-27"
@@ -105,7 +105,7 @@
    "name": "earthtojake/text-to-cad",
    "url": "https://github.com/earthtojake/text-to-cad",
    "desc": "Design physical products with AI",
-   "stars": 29409,
+   "stars": 29448,
    "lang": "Python",
    "topic": "robotics",
    "pushed": "2026-12-24"
@@ -114,7 +114,7 @@
    "name": "affaan-m/ECC",
    "url": "https://github.com/affaan-m/ECC",
    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor ",
-   "stars": 329909,
+   "stars": 330458,
    "lang": "JavaScript",
    "topic": "llm",
    "pushed": "2026-12-23"
@@ -123,25 +123,25 @@
    "name": "NousResearch/hermes-agent",
    "url": "https://github.com/NousResearch/hermes-agent",
    "desc": "The agent that grows with you",
-   "stars": 276515,
+   "stars": 276703,
    "lang": "Python",
    "topic": "llm",
-   "pushed": "2026-12-27"
+   "pushed": "2026-12-28"
   },
   {
    "name": "firecrawl/firecrawl",
    "url": "https://github.com/firecrawl/firecrawl",
    "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-   "stars": 224390,
+   "stars": 224630,
    "lang": "TypeScript",
    "topic": "llm",
-   "pushed": "2026-12-27"
+   "pushed": "2026-12-28"
   },
   {
    "name": "DietrichGebert/ponytail",
    "url": "https://github.com/DietrichGebert/ponytail",
    "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-   "stars": 220186,
+   "stars": 220585,
    "lang": "JavaScript",
    "topic": "llm",
    "pushed": "2026-12-14"
@@ -150,25 +150,25 @@
    "name": "ollama/ollama",
    "url": "https://github.com/ollama/ollama",
    "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "stars": 191553,
+   "stars": 191632,
    "lang": "Go",
    "topic": "llm",
-   "pushed": "2026-12-27"
+   "pushed": "2026-12-28"
   },
   {
    "name": "Significant-Gravitas/AutoGPT",
    "url": "https://github.com/Significant-Gravitas/AutoGPT",
    "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and mode",
-   "stars": 188752,
+   "stars": 188776,
    "lang": "Python",
    "topic": "llm",
-   "pushed": "2026-12-27"
+   "pushed": "2026-12-28"
   },
   {
    "name": "tensorflow/tensorflow",
    "url": "https://github.com/tensorflow/tensorflow",
    "desc": "An Open Source Machine Learning Framework for Everyone",
-   "stars": 200361,
+   "stars": 200381,
    "lang": "C++",
    "topic": "machine-learning",
    "pushed": "2026-12-27"
@@ -177,7 +177,7 @@
    "name": "f/prompts.chat",
    "url": "https://github.com/f/prompts.chat",
    "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete pr",
-   "stars": 181638,
+   "stars": 181672,
    "lang": "MDX",
    "topic": "machine-learning",
    "pushed": "2026-12-24"
@@ -186,34 +186,34 @@
    "name": "huggingface/transformers",
    "url": "https://github.com/huggingface/transformers",
    "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference an",
-   "stars": 170382,
+   "stars": 170420,
    "lang": "Python",
    "topic": "machine-learning",
-   "pushed": "2026-12-26"
+   "pushed": "2026-12-28"
   },
   {
    "name": "rasbt/LLMs-from-scratch",
    "url": "https://github.com/rasbt/LLMs-from-scratch",
    "desc": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
-   "stars": 110565,
+   "stars": 110602,
    "lang": "Jupyter Notebook",
    "topic": "machine-learning",
-   "pushed": "2026-12-17"
+   "pushed": "2026-12-27"
   },
   {
    "name": "pytorch/pytorch",
    "url": "https://github.com/pytorch/pytorch",
    "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-   "stars": 106440,
+   "stars": 106474,
    "lang": "Python",
    "topic": "machine-learning",
-   "pushed": "2026-12-27"
+   "pushed": "2026-12-28"
   },
   {
    "name": "microsoft/ML-For-Beginners",
    "url": "https://github.com/microsoft/ML-For-Beginners",
    "desc": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
-   "stars": 93050,
+   "stars": 93068,
    "lang": "Jupyter Notebook",
    "topic": "machine-learning",
    "pushed": "2026-12-23"
@@ -222,7 +222,7 @@
    "name": "opencv/opencv",
    "url": "https://github.com/opencv/opencv",
    "desc": "Open Source Computer Vision Library",
-   "stars": 92203,
+   "stars": 92211,
    "lang": "C++",
    "topic": "computer-vision",
    "pushed": "2026-12-26"
@@ -231,7 +231,7 @@
    "name": "rohitg00/ai-engineering-from-scratch",
    "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
    "desc": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-   "stars": 84348,
+   "stars": 84401,
    "lang": "Python",
    "topic": "computer-vision",
    "pushed": "2026-12-26"
@@ -240,7 +240,7 @@
    "name": "d2l-ai/d2l-zh",
    "url": "https://github.com/d2l-ai/d2l-zh",
    "desc": "《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。",
-   "stars": 83120,
+   "stars": 83129,
    "lang": "Python",
    "topic": "computer-vision",
    "pushed": "2024-07-30"
@@ -249,7 +249,7 @@
    "name": "microsoft/AI-For-Beginners",
    "url": "https://github.com/microsoft/AI-For-Beginners",
    "desc": "12 Weeks, 24 Lessons, AI for All!",
-   "stars": 72234,
+   "stars": 72268,
    "lang": "Jupyter Notebook",
    "topic": "computer-vision",
    "pushed": "2026-12-23"
@@ -258,10 +258,10 @@
    "name": "ultralytics/ultralytics",
    "url": "https://github.com/ultralytics/ultralytics",
    "desc": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object track",
-   "stars": 64564,
+   "stars": 64576,
    "lang": "Python",
    "topic": "computer-vision",
-   "pushed": "2026-12-27"
+   "pushed": "2026-12-28"
   }
  ]
 }

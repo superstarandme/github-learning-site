@@ -21,3 +21,13 @@ class T2(unittest.TestCase):
         h=g.render(p,"t","s")
         for s in ["更新看板","学习路线清单","localStorage","gh-roadmap-v2","2026-12-27"]:
             self.assertIn(s,h)
+
+class T3(unittest.TestCase):
+    def test_weekly_deterministic_and_rotates(self):
+        d=datetime.date(2026,12,29)
+        self.assertEqual(g.weekly_pick(d), g.weekly_pick(d))
+        self.assertNotEqual(g.weekly_pick(d), g.weekly_pick(d+datetime.timedelta(weeks=1)))
+        self.assertEqual(len(g.weekly_pick(d)), 2)
+    def test_render_weekly(self):
+        p=[{"name":"x/y","url":"https://e.com","desc":"d","stars":1,"lang":"Go","topic":"llm","pushed":""}]
+        h=g.render(p,"t","s"); self.assertIn("本周知识卡片",h); self.assertIn("本周练习",h)

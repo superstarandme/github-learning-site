@@ -49,6 +49,21 @@ ROADMAP = [("git-basics","Git 基础：clone / commit / push / pull"),
  ("cv-basics","计算机视觉：OpenCV 图像处理入门"),
  ("first-pr","给开源项目提第一个 PR"),
  ("own-project","发布自己的第一个开源项目")]
+WEEKLY_CARDS = [
+ ("ros2-node-topic","ROS 2 节点与话题","节点是干活的进程，话题是广播频道：发布者喊、订阅者听，互不知道对方是谁。先跑通 talker/listener，再谈服务与动作。","闭卷写出：节点、话题、发布、订阅各一句话，并默写 ros2 topic list / echo 命令。"),
+ ("retrieval-practice","提取练习","看懂不等于学会：合上资料主动回忆，才是把知识钉进长期记忆的动作。错题比对题更有信息量。","对本周学的一个概念，闭卷写 5 道自测题并作答，错的排进间隔复习。"),
+ ("git-small-commits","小步提交","一次提交只做一件事，信息写清为什么。出了问题能精准回退，评审的人也看得懂。","把手头改动拆成不超过 3 个逻辑提交，每个提交信息一句话说清目的。"),
+ ("read-readme","读 README 的顺序","先看它解决什么问题、快速开始、目录结构，最后才看实现。15 分钟判断一个项目值不值得深入。","挑站内一个项目，15 分钟写下：解决什么、怎么跑、目录分工、一个疑问。"),
+ ("spaced-review","间隔复习","遗忘是指数衰减的：在快忘时复习（2/7/30 天），比一次学透更省总时间。","把本周错题按 2/7/30 天排期，写进清单并勾掉已到期的。"),
+ ("debug-hypothesis","调试先假设","报错先读最后一行，提出一个假设，用最小检查验证，一次只改一处。乱改五处等于没改。","下次报错时先写：症状→假设→最小检查→结果，再动手改代码。"),
+ ("profile-context","个人档案跨 AI","把目标、打法、红线写成一份脱敏档案，换任何 AI 粘贴即接上；隐私与密钥绝不入档。","检查你的 AI 上下文版档案：目标/偏好/红线齐全，且无任何隐私字段。"),
+ ("evidence-first","证据优先","结论要带证据：跑了什么、数字多少、什么失败、什么未验证。没验证就明说未验证。","给最近一个结论补三行：证据、数字、未验证项。"),
+]
+def weekly_pick(date=None, n=2):
+    date = date or datetime.date.today()
+    y, w, _ = date.isocalendar()
+    s = (y * 53 + w) % len(WEEKLY_CARDS)
+    return [WEEKLY_CARDS[(s+i) % len(WEEKLY_CARDS)] for i in range(min(n, len(WEEKLY_CARDS)))]
 def recent_updates(projects, n=5):
     return sorted([p for p in projects if p.get("pushed")],
                   key=lambda p: p["pushed"], reverse=True)[:n]
@@ -73,6 +88,7 @@ a{{color:#58a6ff}}.grid{{display:grid;grid-template-columns:repeat(auto-fill,min
 button,input{{margin:4px;padding:6px 12px;border-radius:16px;border:1px solid #30363d;background:#21262d;color:#e6edf3}}</style></head>
 <body><h1>GitHub 学习展示</h1><p>每天看别人优秀项目，自动更新 · 数据生成于 {html.escape(generated_at)}（{html.escape(source)}）· 共 {len(projects)} 个项目</p>
 <h2>今日精选</h2><div class="grid">{''.join(card(p) for p in daily_pick(projects))}</div>
+<h2>本周知识卡片</h2><div class="grid">{''.join(f'<article class="card"><h3>{html.escape(t)}</h3><p>{html.escape(b)}</p><footer>本周练习：{html.escape(x)}</footer></article>' for _,t,b,x in weekly_pick())}</div>
 <h2>更新看板</h2><p>最近更新的项目（按 push 时间）：</p><ul>{board}</ul>
 <h2>学习路线清单</h2><p id="road-progress"></p><ul style="list-style:none;padding:0">{roadmap}</ul>
 <p><small>勾选保存在本机浏览器（localStorage），不上传。</small></p>
